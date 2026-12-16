@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koreyschada 한국어로 — Koreys tili darsligi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-layer"></div>
+  <div class="bg-overlay"></div>
+
+  <main class="stage">
+    <div class="cover-box" id="coverBox" onclick="openBook()">
+      <img src="IMG_8227 (2).PNG" alt="Koreyschada 한국어로 — Muqova" />
+    </div>
+
+    <div class="book-frame" id="bookFrame">
+      <div class="spread" id="spread"></div>
+      <div class="flip-leaf" id="flipLeaf"></div>
+    </div>
+  </main>
+
+  <nav class="controls-bar" aria-label="Sahifa boshqaruvi">
+    <button class="ctrl-btn" id="prevBtn" type="button" onclick="prevPage()">← Oldingi</button>
+    <button class="home-btn" id="homeBtn" type="button" onclick="goToStart()">Boshiga · 처음으로</button>
+    <button class="ctrl-btn" id="nextBtn" type="button" onclick="nextPage()">Keyingi →</button>
+  </nav>
+
+  <div class="modal-backdrop" id="puzzleModal">
+    <div class="puzzle-dialog">
+      <h3>Bo‘g‘in pazli · 음절 퍼즐</h3>
+      <p>2 ta to‘g‘ri harfni tanlab bo‘g‘in yarating</p>
+      <div class="slots-row">
+        <div class="piece-slot" id="slotA">?</div>
+        <span>+</span>
+        <div class="piece-slot" id="slotB">?</div>
+        <span>=</span>
+        <div class="piece-slot" id="slotOut">?</div>
+      </div>
+      <div class="choices-row" id="choicesRow"></div>
+      <div class="puzzle-status" id="puzzleStatus"></div>
+      <div class="dialog-btns">
+        <button class="dlg-btn" type="button" onclick="clearPuzzle()">Tozalash</button>
+        <button class="dlg-btn primary" type="button" onclick="submitPuzzle()">Tekshirish</button>
+        <button class="dlg-btn" type="button" onclick="closePuzzle()">Yopish</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
